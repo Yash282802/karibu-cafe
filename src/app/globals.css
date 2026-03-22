@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F5F1EB;
+  --color-forest-50: #f0f5f1;
+  --color-forest-100: #dce8de;
+  --color-forest-200: #bbd4bf;
+  --color-forest-300: #8fb996;
+  --color-forest-400: #63996d;
+  --color-forest-500: #427a4d;
+  --color-forest-600: #34613e;
+  --color-forest-700: #2b4e33;
+  --color-forest-800: #25402c;
+  --color-forest-900: #1f3526;
+  --color-forest-950: #0e1c12;
+  --font-family-serif: Georgia, Cambria, "Times New Roman", serif;
+  --font-family-sans: system-ui, -apple-system, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.menu-item-hover {
+  transition: all 0.3s ease;
+}
+
+.menu-item-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.category-tab {
+  transition: all 0.3s ease;
+}
+
+.category-tab:hover,
+.category-tab.active {
+  color: #427a4d;
+  border-bottom: 2px solid #427a4d;
+}
+
+.veg-indicator {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #22c55e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.veg-indicator::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+
+.cart-badge {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
